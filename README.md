@@ -11,4 +11,4 @@ Construo APIs com Spring Boot, mensageria e bancos relacionais e NoSQL.
 - **[CodeBlog API](https://github.com/GuilhermeMenez/CodeBlogAPI)**: rede social de blogs com JWT, RabbitMQ, notificações em tempo real e busca com Elasticsearch
 
 ### Contato
-[LinkedIn]([https://linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/guilherme-menezes-tavares/)) · seuemail@exemplo.com
+[LinkedIn]([https://linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/guilherme-menezes-tavares/)) · LinkedIn

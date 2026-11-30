@@ -1,6 +1,8 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Guilherme%20Menezes&fontSize=40&fontAlignY=35&desc=Desenvolvedor%20Java%20Backend&descAlignY=55)
+
 # Olá, sou o Guilherme 👋
 
-Desenvolvedor backend Java em transição de Product Owner Técnico.
+Desenvolvedor backend Java.
 Construo APIs com Spring Boot, mensageria e bancos relacionais e NoSQL.
 🔎 Aberto a vagas de desenvolvedor Java júnior.
 
@@ -12,3 +14,5 @@ Construo APIs com Spring Boot, mensageria e bancos relacionais e NoSQL.
 
 ### Contato
 [linkedin.com/in/guilherme-menezes-tavares](https://www.linkedin.com/in/guilherme-menezes-tavares/)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)

@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, sou o Guilherme 👋
 
-<!--
-**GuilhermeMenez/GuilhermeMenez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor backend Java em transição de Product Owner Técnico.
+Construo APIs com Spring Boot, mensageria e bancos relacionais e NoSQL.
+🔎 Aberto a vagas de desenvolvedor Java júnior.
 
-Here are some ideas to get you started:
+### Stack
+[![Stack](https://skillicons.dev/icons?i=java,spring,postgres,redis,rabbitmq,docker)](https://skillicons.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos em destaque
+- **[CodeBlog API](https://github.com/GuilhermeMenez/CodeBlogAPI)**: rede social de blogs com JWT, RabbitMQ, notificações em tempo real e busca com Elasticsearch
+
+### Contato
+[LinkedIn](https://linkedin.com/in/SEU-USUARIO) · seuemail@exemplo.com

@@ -1,9 +1,9 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=6DB33F&height=180&section=header&text=Guilherme%20Menezes&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=Desenvolvedor%20Java%20Backend&descAlignY=62)
- 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=public+class+Guilherme+%7B;Desenvolvedor+Java+Backend;Spring+Boot+%E2%80%A2+RabbitMQ+%E2%80%A2+Redis" alt="Typing SVG" />
+</p>
 # Olá, sou o Guilherme 👋
  
-Desenvolvedor backend Java.
-Construo APIs com Spring Boot.
+Desenvolvedor backend Java focado em construir APIs com Spring Boot.
  
 ### Stack
 [![Stack](https://skillicons.dev/icons?i=java,spring,postgres,redis,rabbitmq,docker)](https://skillicons.dev)
@@ -16,5 +16,4 @@ Construo APIs com Spring Boot.
     <img src="https://img.shields.io/badge/LinkedIn-Guilherme%20Menezes-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
 </p>
-![footer](https://capsule-render.vercel.app/api?type=rect&color=6DB33F&height=120&section=footer)
  
